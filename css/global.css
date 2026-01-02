@@ -1,0 +1,39 @@
+/* Configurações Globais e Variáveis */
+:root {
+  --cor-fundo: #080707;
+  --cor-texto: aliceblue;
+  --cor-detalhe: antiquewhite;
+  --fonte-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fonte-principal);
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Impede que qualquer coisa crie scroll horizontal */
+html, body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+/* Garante que imagens e vídeos não estourem o tamanho dos containers */
+img, video {
+  max-width: 100%;
+  display: block;
+}
+
+/* Box-sizing em tudo para facilitar o cálculo de largura */
+* {
+  box-sizing: border-box;
+}

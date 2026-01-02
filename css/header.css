@@ -1,0 +1,91 @@
+.container {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+}
+
+/* Header */
+.header-bg {
+  background-color: var(--cor-fundo);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Para não quebrar em telas pequenas */
+  gap: 20px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--cor-texto);
+  transition: 0.3s;
+}
+
+.logo:hover {
+  color: var(--cor-detalhe);
+}
+
+.header-menu {
+  display: flex;
+  gap: 20px;
+}
+
+.header-menu a {
+  color: var(--cor-texto);
+  font-size: 1.2rem;
+  padding: 10px 0;
+  display: inline-block;
+  position: relative; /* Para o efeito da linha embaixo */
+}
+
+/* Efeito "lindinho" no hover em vez de mudar o tamanho da fonte */
+.header-menu a::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: var(--cor-detalhe);
+  transition: 0.3s;
+}
+
+.header-menu a:hover {
+  color: var(--cor-detalhe);
+}
+
+.header-menu a:hover::after {
+  width: 100%;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .header-menu {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 760px) {
+  .header {
+    flex-direction: column; /* Coloca um embaixo do outro */
+    gap: 15px;
+    text-align: center;
+  }
+
+  .header-lista {
+    justify-content: center;
+    padding: 0;
+    gap: 10px;
+  }
+
+  .header-lista a {
+    font-size: 1rem; /* Diminui um pouco o texto no celular */
+  }
+}
